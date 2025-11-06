@@ -1,0 +1,13 @@
+5-Model Ensemble Results
+============================================================
+
+Best Individual: 95.53%
+Ensemble (weighted): 95.59%
+Improvement: +-0.03%
+
+Individual Models:
+  model_0_seed42.pth: 94.99%
+  model_1_seed123.pth: 94.90%
+  model_2_seed456.pth: 94.58%
+  model_3_seed789.pth: 94.82%
+  original_model.pth: 95.53%
